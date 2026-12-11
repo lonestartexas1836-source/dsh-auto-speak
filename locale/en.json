@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto-speak",
+    "description": "Reads assistant replies aloud using the browser's built-in speech synthesis."
+  }
+}
